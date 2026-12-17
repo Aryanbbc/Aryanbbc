@@ -1,0 +1,57 @@
+{
+  "githubUsername": "Aryanbbc",
+  "shortName": "Aryan",
+  "role": "CS student building AI-powered software and developer tools",
+  "location": "Guntur, India",
+  "photo": "assets/profile-photo.png",
+  "about": [
+    { "message": "building ProspectLens — open-source lead intelligence for businesses", "date": "2026-12-17" },
+    { "message": "learning production AI, full-stack engineering, and cloud deployment", "date": "2026-12-17" },
+    { "message": "shipped FinAgent, a multi-agent quantitative research platform", "date": "2026-11-17" },
+    { "message": "started my computer science journey", "date": "2024-01-01" }
+  ],
+  "stack": [
+    "Python", "Java", "JavaScript", "TypeScript", "React", "Next.js", "Node.js", "FastAPI",
+    "PostgreSQL", "Tailwind CSS", "Git", "Docker", "Linux", "PyTorch", "Three.js", "Figma"
+  ],
+  "projects": [
+    {
+      "name": "ProspectLens",
+      "url": "https://github.com/Aryanbbc/prospectlens",
+      "description": "Open-source business discovery and lead intelligence, built around live OpenStreetMap data.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "FastAPI", "OpenStreetMap"]
+    },
+    {
+      "name": "FinAgent",
+      "url": "https://github.com/Aryanbbc/FinAgent",
+      "description": "A multi-agent quantitative trading research platform with an iterative research workflow.",
+      "language": "Python",
+      "tags": ["Multi-agent", "Quant", "Research"]
+    },
+    {
+      "name": "CivicPulse AI",
+      "url": "https://github.com/Aryanbbc/civicpulse-ai",
+      "description": "An AI-assisted civic issue reporting and community intelligence project.",
+      "language": "Python",
+      "tags": ["AI", "Civic tech", "Automation"]
+    },
+    {
+      "name": "AutoSentinel",
+      "url": "https://github.com/Aryanbbc/autosentinel",
+      "description": "A software project focused on automated monitoring and intelligent assistance.",
+      "language": "Python",
+      "tags": ["Automation", "AI", "Developer tools"]
+    }
+  ],
+  "links": {
+    "Instagram": "https://instagram.com/YOUR_INSTAGRAM",
+    "GitHub": "https://github.com/Aryanbbc",
+    "LinkedIn": "https://linkedin.com/in/YOUR_LINKEDIN",
+    "Email": "mailto:YOUR_PUBLIC_EMAIL"
+  },
+  "accent": "red",
+  "preview": {
+    "readmeWidth": 1280
+  }
+}

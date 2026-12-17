@@ -1,0 +1,2 @@
+Portrait source: profile-photo.png is a transparent-background square crop generated from the supplied photo.
+The renderer samples its alpha channel so empty background cells remain transparent in both themes.

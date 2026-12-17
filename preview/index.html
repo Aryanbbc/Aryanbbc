@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Animated GitHub Profile — Preview</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:28px;background:#eee8e3;color:#1e0b0c;font:14px ui-monospace,SFMono-Regular,monospace}.toolbar{max-width:1320px;margin:0 auto 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.toolbar button{border:1px solid #cbb8b2;background:#fff7f1;border-radius:8px;padding:9px 14px;font:inherit;cursor:pointer}.panels{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:2600px;margin:auto}.panel{min-width:0}.panel h2{font-size:14px;font-weight:500;margin:0 0 12px}.readme{padding:28px 20px;background:#fff;border:1px solid #ddd;border-radius:12px;max-width:1280px;margin:auto}.readme img{display:block;width:100%;height:auto;margin:0 0 16px}.readme table{border-collapse:collapse;width:100%;table-layout:fixed;margin:0 0 16px}.readme td{padding:3px;vertical-align:top}.readme td img{margin:0}.dark .readme{background:#0d1117;border-color:#30363d}.dark{color:#eee}.dark .panel h2{color:#ddd}@media(max-width:900px){.panels{grid-template-columns:1fr}.readme{padding:12px}}
+</style></head>
+<body>
+<div class="toolbar"><div>PROFILE CARDS / LOCAL PREVIEW</div><button id="toggle">Show dark mode only</button></div>
+<div class="panels" id="panels">
+<section class="panel light"><h2>LIGHT · GitHub README width</h2><div class="readme" id="light"></div></section>
+<section class="panel dark"><h2>DARK · GitHub README width</h2><div class="readme" id="dark"></div></section>
+</div>
+<script>
+const cards=['header','about','stack'];const add=(root,card,alt)=>{const img=document.createElement('img');img.src=`../profile/cards/${card}-${root.id}.svg`;img.alt=alt;root.append(img)};
+for(const id of ['light','dark']){const root=document.getElementById(id);for(const [card,alt] of [['header','Profile header'],['about','About commit log'],['stack','Technology stack']])add(root,card,alt);const table=document.createElement('table');const tr=document.createElement('tr');for(const card of ['stats','languages']){const td=document.createElement('td');add(td,card,card);tr.append(td)}table.append(tr);root.append(table);add(root,'streak','Contribution streak');add(root,'projects-heading','Projects');const projectTable=document.createElement('table');for(let row=0;row<2;row++){const r=document.createElement('tr');for(let col=0;col<2;col++){const n=row*2+col+1,td=document.createElement('td');add(td,`project-${n}`,`Project ${n}`);r.append(td)}projectTable.append(r)}root.append(projectTable);const links=document.createElement('table'),lr=document.createElement('tr');for(const name of ['instagram','github','linkedin','email']){const td=document.createElement('td');add(td,`link-${name}`,`${name} link`);lr.append(td)}links.append(lr);root.append(links);add(root,'footer','Footer status')}
+document.getElementById('toggle').onclick=()=>{const panels=document.getElementById('panels');const isDarkOnly=panels.dataset.dark==='1';panels.style.gridTemplateColumns=isDarkOnly?'1fr 1fr':'1fr';document.querySelector('.light').style.display=isDarkOnly?'block':'none';panels.dataset.dark=isDarkOnly?'0':'1';document.getElementById('toggle').textContent=isDarkOnly?'Show dark mode only':'Show both themes'};
+</script></body></html>
